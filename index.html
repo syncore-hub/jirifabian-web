@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiří Fabian | Masáže</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #faf9f7;
+            color: #2c2c2c;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 560px;
+            padding: 3rem 2rem;
+        }
+
+        /* Info section */
+        .info {
+            text-align: center;
+            padding-bottom: 3rem;
+        }
+
+        .name {
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.4rem;
+        }
+
+        .practice {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: #7a7168;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+        }
+
+        .contact {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .contact a {
+            color: #5a5048;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+
+        .contact a:hover {
+            color: #2c2c2c;
+        }
+
+        /* Divider */
+        .divider {
+            width: 60px;
+            height: 1px;
+            background: #d4cfc9;
+            margin: 0 auto 3rem;
+        }
+
+        /* Client section */
+        .client-section {
+            text-align: center;
+        }
+
+        .client-label {
+            font-size: 0.85rem;
+            color: #9a9490;
+            letter-spacing: 0.06em;
+            margin-bottom: 1rem;
+        }
+
+        .btn-login {
+            display: inline-block;
+            padding: 0.85rem 2.5rem;
+            background: #2c2c2c;
+            color: #faf9f7;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 400;
+            letter-spacing: 0.04em;
+            border-radius: 4px;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .btn-login:hover {
+            background: #444;
+            transform: translateY(-1px);
+        }
+
+        .btn-login:active {
+            transform: translateY(0);
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+            .name {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="info">
+            <h1 class="name">Jiří Fabian</h1>
+            <p class="practice">Masáže</p>
+            <div class="contact">
+                <a href="tel:+420778882776">+420 778 882 776</a>
+                <a href="mailto:masaze@jirifabian.cz">masaze@jirifabian.cz</a>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="client-section">
+            <p class="client-label">Klientská sekce</p>
+            <a href="#" class="btn-login">Přihlášení pro klienty</a>
+        </div>
+    </div>
+</body>
+</html>
